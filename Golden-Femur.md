@@ -6,4 +6,4 @@ Crafting:
 
 Usages:
 
-![Golden Femur Usage](https://www.dropbox.com/s/wap1tuhborvgrov/Treasure%20Bone%201.gif?dl=0)
+![Golden Femur Usage](Treasure Bone 1.gif)
