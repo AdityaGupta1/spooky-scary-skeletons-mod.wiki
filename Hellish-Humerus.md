@@ -1,3 +1,5 @@
+<img src="https://github.com/AdityaGupta1/spooky-scary-skeletons-mod/blob/master/src/main/resources/assets/spooky/textures/items/bone3.png" alt="Golden Femur" height="64" width="64"/>
+
 ### The Hellish Humerus is a nether-themed bone that is significantly harder to craft than the Treasure Bone, and is part of the Tier I set of bones.
 
 **Crafting**:
