@@ -1,10 +1,10 @@
-The Enderman's Arm is the last bone of the Tier I set, and is the hardest to craft.
+### The Enderman's Arm is the last bone of the Tier I set, and is the hardest to craft.
 
-Crafting:
+**Crafting**:
 
 ![Enderman's Arm Crafting](Enderman's Arm 1.gif)
 
-Usage:
+**Usage**:
 
 ![Enderman's Arm Usage](Vorpal Sword 1.gif)
 
