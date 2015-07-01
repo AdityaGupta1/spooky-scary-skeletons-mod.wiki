@@ -1,9 +1,9 @@
-The Golden Femur is the first bone a player should make in this mod.
+The Golden Femur is the first bone a player should make in this mod. It is part of the Tier I set of bones.
 
 Crafting:
 
-![Golden Femur Crafting](https://www.dropbox.com/s/v1yenozfqr40l0v/Golden%20Femur%201.gif?dl=0)
+![Golden Femur Crafting](Golden Femur 1.gif)
 
-Usages:
+Usage:
 
-![Golden Femur Usage](https://www.dropbox.com/s/wap1tuhborvgrov/Treasure%20Bone%201.gif?dl=0)
+![Golden Femur Usage](Treasure Bone 1.gif)
