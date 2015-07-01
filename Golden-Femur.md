@@ -9,3 +9,5 @@
 **Usage**:
 
 ![Golden Femur Usage](Treasure Bone 1.gif)
+
+![Golden Femur Usage](Gold Sword 1.gif)
