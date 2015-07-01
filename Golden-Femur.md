@@ -1,4 +1,4 @@
-![Golden Femur](https://github.com/AdityaGupta1/spooky-scary-skeletons-mod/blob/master/src/main/resources/assets/spooky/textures/items/bone1.png =64x64)
+![Golden Femur](https://github.com/AdityaGupta1/spooky-scary-skeletons-mod/blob/master/src/main/resources/assets/spooky/textures/items/bone1.png =64x)
 
 ### The Golden Femur is the first bone a player should make in this mod. It is part of the Tier I set of bones.
 
