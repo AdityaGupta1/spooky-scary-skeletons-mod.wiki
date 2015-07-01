@@ -1,3 +1,5 @@
+![Golden Femur](https://github.com/AdityaGupta1/spooky-scary-skeletons-mod/blob/master/src/main/resources/assets/spooky/textures/items/bone1.png)
+
 ### The Golden Femur is the first bone a player should make in this mod. It is part of the Tier I set of bones.
 
 #### This bone is relatively cheap to make and provides an easier way to make gold swords, using 16 gold nuggets, 2 bones, and a stick instead of 18 gold nuggets and a stick.
