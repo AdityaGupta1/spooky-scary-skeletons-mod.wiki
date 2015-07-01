@@ -1,4 +1,8 @@
+<img src="https://github.com/AdityaGupta1/spooky-scary-skeletons-mod/blob/master/src/main/resources/assets/spooky/textures/items/bone4.png" alt="Golden Femur" height="64" width="64"/>
+
 ### The Enderman's Arm is the last bone of the Tier I set, and the hardest to craft.
+
+#### The Enderman's Arm does not drop from Endermen as the name suggests. However, if you have a lot of Hellish Humerus bones, then you should be able to craft these easily. They are very important bones because they are used in all Tier I tool crafting except for the Flaming Blade, which is the least powerful sword of the group.
 
 **Crafting**:
 
