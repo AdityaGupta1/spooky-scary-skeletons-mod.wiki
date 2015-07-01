@@ -1,4 +1,4 @@
-![Skeleton](skeleton.png)
+![Skeleton](bone1.png)
 
 **Bob the skeleton says, "Hi there!" He also says, "Welcome to the Spooky Scary Skeletons wiki!"**
 
