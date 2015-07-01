@@ -1,4 +1,4 @@
-The Treasure Bone is the second bone that should be crafted, and is a little bit harder to obtain than the Golden Femur. Like the Golden Femur, it is part of the Tier I set of bones.
+### The Treasure Bone is the second bone that should be crafted, and is a little bit harder to obtain than the Golden Femur. Like the Golden Femur, it is part of the Tier I set of bones.
 
 Crafting:
 
