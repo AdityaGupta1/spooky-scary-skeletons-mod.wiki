@@ -2,6 +2,8 @@
 
 ### The Hellish Humerus is a nether-themed bone that is significantly harder to craft than the Treasure Bone, and is part of the Tier I set of bones.
 
+#### This bone can also be used as furnace fuel for twice the duration of lava, which is 40000 ticks, or 2000 seconds.
+
 **Crafting**:
 
 ![Hellish Humerus Crafting](Hellish Humerus 1.gif)
