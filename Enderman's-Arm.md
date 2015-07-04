@@ -23,3 +23,7 @@
 ![Enderman's Arm Usage](Infused Axe (Tier I) 2.gif)
 
 ![Enderman's Arm Usage](Infused Shovel (Tier I) 1.gif)
+
+![Enderman's Arm Usage](Ender Rifle 1.gif)
+
+![Enderman's Arm Usage](Ender Pearl 1.gif)
