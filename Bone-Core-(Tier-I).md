@@ -8,3 +8,12 @@
 
 **Usage:**
 
+![Bone Core (Tier I) Usage](Infused Sword (Tier I) 1.gif)
+
+![Bone Core (Tier I) Usage](Infused Pickaxe (Tier I) 1.gif)
+
+![Bone Core (Tier I) Usage](Infused Axe (Tier I) 1.gif)
+
+![Bone Core (Tier I) Usage](Infused Axe (Tier I) 2.gif)
+
+![Bone Core (Tier I) Usage](Infused Shovel (Tier I) 1.gif)
