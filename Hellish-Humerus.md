@@ -13,3 +13,5 @@
 ![Hellish Humerus Usage](Enderman's Arm 1.gif)
 
 ![Hellish Humerus Usage](Flaming Blade 1.gif)
+
+![Hellish Humerus Usage](Blazing Fury 1.gif)
