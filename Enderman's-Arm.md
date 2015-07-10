@@ -26,4 +26,8 @@
 
 ![Enderman's Arm Usage](Ender Rifle 1.gif)
 
+![Enderman's Arm Usage](Ender Crossbow 1.gif)
+
+![Enderman's Arm Usage](Pulsating Bolt 1.gif)
+
 ![Enderman's Arm Usage](Ender Pearl 1.gif)
