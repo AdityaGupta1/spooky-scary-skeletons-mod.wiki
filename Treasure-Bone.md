@@ -9,3 +9,5 @@
 **Usage**:
 
 ![Treasure Bone Usage](Hellish Humerus 1.gif)
+
+![Treasure Bone Usage](Bone Core (Tier I) 1.gif)
