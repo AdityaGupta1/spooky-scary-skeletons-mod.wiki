@@ -4,6 +4,8 @@
 
 #### The Enderman's Arm does not drop from Endermen as the name suggests. However, if you have a lot of Hellish Humerus bones, then you should be able to craft these easily. They are very important bones because they are used in all Tier I tool crafting except for the Flaming Blade, which is the least powerful sword of the group.
 
+### This bone is also used to craft the Ender Rifle and Ender Crossbow, both of which are powerful ranged weapons. However, crafting these, and even the Pulsating Bolts which the crossbow uses as ammunition, can prove difficult as this bone is hard to obtain.
+
 **Crafting**:
 
 ![Enderman's Arm Crafting](Enderman's Arm 1.gif)
