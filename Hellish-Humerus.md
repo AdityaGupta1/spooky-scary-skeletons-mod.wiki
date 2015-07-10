@@ -15,3 +15,5 @@
 ![Hellish Humerus Usage](Flaming Blade 1.gif)
 
 ![Hellish Humerus Usage](Blazing Fury 1.gif)
+
+![Hellish Humerus Usage](Bone Core (Tier I) 1.gif)
